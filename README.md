@@ -240,6 +240,7 @@
 | [0682-baseball-game](https://github.com/ankit-97916/leecodeAndGFG/tree/master/0682-baseball-game) |
 | [0695-max-area-of-island](https://github.com/ankit-97916/leecodeAndGFG/tree/master/0695-max-area-of-island) |
 | [0713-subarray-product-less-than-k](https://github.com/ankit-97916/leecodeAndGFG/tree/master/0713-subarray-product-less-than-k) |
+| [0724-find-pivot-index](https://github.com/ankit-97916/leecodeAndGFG/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/ankit-97916/leecodeAndGFG/tree/master/0733-flood-fill) |
 | [0739-daily-temperatures](https://github.com/ankit-97916/leecodeAndGFG/tree/master/0739-daily-temperatures) |
 | [0746-min-cost-climbing-stairs](https://github.com/ankit-97916/leecodeAndGFG/tree/master/0746-min-cost-climbing-stairs) |
@@ -483,6 +484,7 @@
 |  |
 | ------- |
 | [0713-subarray-product-less-than-k](https://github.com/ankit-97916/leecodeAndGFG/tree/master/0713-subarray-product-less-than-k) |
+| [0724-find-pivot-index](https://github.com/ankit-97916/leecodeAndGFG/tree/master/0724-find-pivot-index) |
 ## Monotonic Queue
 |  |
 | ------- |
