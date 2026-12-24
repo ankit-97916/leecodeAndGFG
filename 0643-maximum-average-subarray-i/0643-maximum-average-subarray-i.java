@@ -1,26 +1,17 @@
 class Solution {
-    public double findMaxAverage(int[] nums, int k) {
-        return maxAverage(nums, k );
-    }
-    public static double maxAverage(int[] arr, int k){
-         double maxAve =   -Double.MAX_VALUE;
-         double ave = 0;
-         int sum = 0;
-         int i = 0;
-         int j = 0;
-         while(j < arr.length){
-            
-            sum = sum + arr[j]; // add curent element --- 
-            ave = (double) sum/k; // calculate averge current -
-
-            if(j-i+1 == k){
-                maxAve = Math.max(maxAve, ave);
-                sum = sum - arr[i];
-                i++;
-            }
-            j++;
+    public double findMaxAverage(int[] arr, int k) {
+         double average  = 0;
+         //caculate first window average
+         for(int i=0; i<k; i++){
+            average  = average+arr[i];
          }
 
-         return  maxAve;
+         double maxAverage  = average;
+         for(int i=k; i<arr.length; i++){
+            average  =  average-arr[i-k] + arr[i];
+            maxAverage = Math.max(average ,  maxAverage);
+         }
+
+         return maxAverage/k;
     }
 }
