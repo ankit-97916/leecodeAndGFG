@@ -1,38 +1,46 @@
 class Solution {
-    public int maxVowels(String s, int k) {
-        return maxVowel(s, k);
-    }
 
-    public static int maxVowel(String s , int k){
-        int i= 0;
-        int j = 0;
+    public int maxVowels(String s, int k) {
+
         int count = 0;
-        int maxCount = 0;
-        while(j < s.length()){
-            //calculate answer
-            char ch =  s.charAt(j);
-            if(ch == 'a' || ch == 'e' || ch == 'i' ||  ch == 'o' || ch == 'u'){
+
+        // Calculate first window
+        for(int i = 0; i < k; i++){
+
+            if(s.charAt(i) == 'a' || s.charAt(i) == 'e' ||
+               s.charAt(i) == 'i' || s.charAt(i) == 'o' ||
+               s.charAt(i) == 'u'){
+
                 count++;
             }
-            // maintainr window--
-            if(j-i+1 < k){
-                j++;
-            }
-            // when widow full-
-           else if(j-i+1 == k){
-                maxCount = Math.max(count, maxCount);
-            
-            // remove from  window startinf index--
-            char remove = s.charAt(i);
-            if(remove == 'a' || remove == 'e' || remove == 'i' ||remove == 'o' ||remove == 'u' ){
+        }
+
+        int maxCount = count;
+
+        // Sliding window
+        for(int i = k; i < s.length(); i++){
+
+            // Remove outgoing character
+            if(s.charAt(i-k) == 'a' || s.charAt(i-k) == 'e' ||
+               s.charAt(i-k) == 'i' || s.charAt(i-k) == 'o' ||
+               s.charAt(i-k) == 'u'){
+
                 count--;
             }
-            // slide the window 
-            i++;
-            j++;
 
+            // Add incoming character
+            if(s.charAt(i) == 'a' || s.charAt(i) == 'e' ||
+               s.charAt(i) == 'i' || s.charAt(i) == 'o' ||
+               s.charAt(i) == 'u'){
+
+                count++;
             }
+
+            maxCount = Math.max(maxCount, count);
+
+           
         }
+
         return maxCount;
     }
 }
